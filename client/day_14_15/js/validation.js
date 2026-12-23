@@ -55,7 +55,7 @@ function register() {
  
     if (!usernameRegex.test(username)) {
         if (typeof alert === "function") {
-            alert("Username should not contain special ");
+            alert("Username should not contain special characters");
         }
         return false;
     }
